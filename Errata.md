@@ -1,7 +1,3 @@
-## Errata 4.5
-
-https://www.reddit.com/r/medicalschool/comments/3zs962/brosencephalon_anki_errata_thread_pt_45/
-
 ## Errata 4
 
 https://www.reddit.com/r/medicalschool/comments/43e8mm/brosencephalon_deck_updated_thru_errata_4_posted/
